@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    background-image: url(./images/logo.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+#logoName{
+    color: rgb(255, 111, 0);
+    font-size: 2.5rem;
+}
+#navSection ul{
+    display: flex;
+    gap: 6rem;
+    list-style: none;
+}
+#navSection ul li a{
+    text-decoration: none;
+    color: aliceblue;
+}
+#navSection ul li a:hover{
+    color: rgb(255, 111, 0);
+    transition: all 0.2s ease-in-out;
+}
+#searchSection{
+    display: flex;
+}
+#searchSection input{
+    width: 15rem;
+    height: 2rem;
+    background-color: rgba(3, 16, 73, 0.172);
+    border: 1px solid rgba(255, 255, 255, 0.657);
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    color: rgb(245, 242, 242);
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+}
+#searchSection input::placeholder{
+    color: rgba(255, 255, 255, 0.822);
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+}
+#searchSection button{
+    width: 5rem;
+    height: 2rem;
+    background-color: rgb(242, 113, 21);
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    border: none;
+    color: aliceblue;
+}
+#searchSection button:hover{
+    background-color: rgba(255, 111, 0, 0.838);
+    cursor: pointer;
+}
+#mainContent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80vh;
+
+}
+.section1{
+    color: aliceblue;
+    line-height: 1.5em;
+}
+.section1 h1{
+    margin-bottom: 15px;
+    line-height: 1.2em;
+    font-size: 3em;
+}
+.section1 span{
+    color: rgb(242, 113, 21);
+}
+.section1 button{
+    margin-top: 15px;
+    padding: 15px;
+    border: none;
+    font-family: gilroy;
+    font-size: 1.2rem;
+    font-weight: 600px;
+    background-color: rgb(242, 113, 21);
+    border-radius: 10px;
+}
+.section1 button:hover{
+    background-color: rgba(255, 111, 0, 0.838);
+    cursor: pointer;
+}
+.section2{
+    border: 1px solid white;
+    border-radius: 7px;
+    padding: 20px;
+    color: aliceblue;
+    line-height: 1.5em;
+    text-align: center;
+    width: 20rem;
+    height: auto;
+    background-color: rgba(12, 12, 12, 0.554);
+}
+.sech2{
+    padding: 10px;
+    background-color: white;
+    color: rgb(197, 157, 104);
+    border-radius: 7px;
+    width: 10rem;
+    text-align: center;
+    position: relative;
+    left: 4rem;
+    margin-bottom: 5px;
+}
+.inp{
+    width: 15rem;
+    height: 2rem;
+    margin: 0.3rem;
+    border-radius: 7px;
+    border: none;
+    text-align: center;
+    background-color: rgba(247, 249, 252, 0.144);
+    color: rgb(245, 242, 242);
+    outline: none;
+}
+.inp::placeholder{
+    color: rgba(255, 255, 255, 0.822);
+}
+.section2 button{
+    margin-top: 10px;
+    padding: 5px;
+    width: 14rem;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    font-size: large;
+    background-color: rgb(242, 113, 21);
+    font-family: gilroy;
+}
+.section2 button:hover{
+    background-color: rgba(255, 111, 0, 0.838);
+    cursor: pointer;
+}
+.section2 a{
+    text-decoration: none;
+    color: rgb(7, 223, 219);
+}
+.section2 a:hover{
+    cursor: pointer;
+    color: rgba(255, 111, 0, 0.838);
+}
+.section2 img:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.5s;
+
+}
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    #navSection ul{
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #searchSection{
+        width: 100%;
+        justify-content: center;
+    }
+
+    #searchSection input{
+        width: 50%;
+    }
+
+    #searchSection button{
+        width: 30%;
+    }
+
+    #mainContent{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 2rem;
+    }
+
+    .section1{
+        text-align: center;
+    }
+
+    .section1 h1{
+        font-size: 2rem;
+    }
+
+    .section1 p{
+        font-size: 0.9rem;
+    }
+
+    .section2{
+        width: 90%;
+    }
+
+    .sech2{
+        left: 0;
+        margin: 0 auto;
+    }
+
+    .inp{
+        width: 90%;
+    }
+
+    .section2 button{
+        width: 90%;
+    }
+
+    .section2 img{
+        width: 25px;
+        margin: 5px;
+    }
+}
